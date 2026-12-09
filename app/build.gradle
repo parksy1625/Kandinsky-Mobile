@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android { namespace 'com.kandinskymobile.app'; compileSdk 35
+ defaultConfig { applicationId 'com.kandinskymobile.app'; minSdk 28; targetSdk 35; versionCode 1; versionName '1.0-alpha'; ndk { abiFilters 'arm64-v8a' } }
+ packaging { jniLibs { useLegacyPackaging = true } }
+}
